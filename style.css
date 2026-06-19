@@ -1,0 +1,10 @@
+
+body{font-family:Arial,sans-serif;background:#fff0f6;background-image:radial-gradient(#ffd6e7 2px,transparent 2px);background-size:24px 24px;margin:0}
+nav{background:#f8c8dc;padding:12px;display:flex;gap:15px}
+nav a{text-decoration:none;color:#333;font-weight:bold}
+.container{max-width:1000px;margin:auto;padding:20px}
+.card{background:white;border-radius:20px;padding:20px;margin:15px 0;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+.btn{background:#cdb4ff;padding:10px 15px;border-radius:12px;text-decoration:none;color:black}
+.progress{background:#eee;border-radius:20px}
+.progress div{background:#a0c4ff;color:black;padding:8px;border-radius:20px;width:75%}
+iframe{border:none;border-radius:12px}
